@@ -12,9 +12,9 @@
 
 | # | Photo | Name | Student ID | GitHub | Role |
 |:-:|:-----:|------|:----------:|--------|------|
-| 1 | <img src="https://github.com/wencyone.png" width="50"> | Vural Gul (Wency) | 116936261 | [@wencyone](https://github.com/wencyone) | Coordinator |
+| 1 | <img src="https://github.com/wencyone.png" width="50"> | Vural Gul (Wency) | 116936261 | [@wencyone](https://github.com/wencyone) | Video & GitHub Lead |
 | 2 | <img src="https://github.com/diako0026.png" width="50"> | Diyako Najdmazhar | 124309261 | [@diako0026](https://github.com/diako0026) | Researcher |
-| 3 | <img src="https://github.com/Israel-Kanyinda.png" width="50"> | Israel Kanyinda | 105461263 | [@Israel-Kanyinda](https://github.com/Israel-Kanyinda) | Video Editor |
+| 3 | <img src="https://github.com/Israel-Kanyinda.png" width="50"> | Israel Kanyinda | 105461263 | [@Israel-Kanyinda](https://github.com/Israel-Kanyinda) | Script Writer |
 
 <br>
 
