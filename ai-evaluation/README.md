@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,100:06b6d4&height=150&section=header&text=AI%20Evaluation&fontSize=36&fontColor=ffffff&fontAlignY=40" width="100%">
 
-![Owner](https://img.shields.io/badge/Owner-Vural%20Gul%20(Wency)-4f46e5?style=for-the-badge)
+![Owner](https://img.shields.io/badge/Owners-Wency%20%7C%20Diyako%20%7C%20Israel-4f46e5?style=for-the-badge)
 ![Branch](https://img.shields.io/badge/Branch-docs%2Fproject--documentation-06b6d4?style=for-the-badge)
 
 <br>
