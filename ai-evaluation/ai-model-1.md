@@ -3,7 +3,7 @@
 </div>
 
 **AI model:**  
-**Version (if known):**  
+**Version:**  
 **Date:**  
 
 ### 💬 Our Prompt
