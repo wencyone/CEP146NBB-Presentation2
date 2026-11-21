@@ -20,4 +20,9 @@
 
 <br>
 
+![Files](https://img.shields.io/badge/📂%20Files-4f46e5?style=for-the-badge)
+
+[![Articles](https://img.shields.io/badge/📰%20Articles-06b6d4?style=for-the-badge)](articles.md)
+[![Daily Log](https://img.shields.io/badge/📅%20Daily%20Log-06b6d4?style=for-the-badge)](daily-log.md)
+
 </div>
