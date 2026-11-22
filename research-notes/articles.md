@@ -44,3 +44,35 @@
 
 **Useful number or quote:**
 > Write here...
+
+<br>
+
+### 📰 Article 4
+
+**Title:**  
+**Source:**  
+**Date:**  
+**Link:**  
+
+**Main point:**
+> Write here...
+
+**Useful number or quote:**
+> Write here...
+
+<br>
+
+### 📰 Article 5
+
+**Title:**  
+**Source:**  
+**Date:**  
+**Link:**  
+
+**Main point:**
+> Write here...
+
+**Useful number or quote:**
+> Write here...
+
+<br>
