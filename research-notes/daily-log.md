@@ -24,7 +24,7 @@ brainstorm search keywords like "AI impact on junior tech hiring.
 Wrote the final draft of the presentation script. Made sure to include the specific data points (like the 16% drop for young workers and the 27% to 9% drop at Anthropic). Adjusted the tone to make it sound natural for speaking and added the references.
 
 **🎯 What will I do next?**
-> Write here...
+Share the script with my group members so we can divide the speaking parts, practice our timing, and create the visual slides.
 
 **🚧 Any problems?**
 > Write here...
