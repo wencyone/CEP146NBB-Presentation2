@@ -15,7 +15,7 @@
 | ✅ | Find real numbers about entry-level hiring and AI |
 | ✅ | Find examples of companies replacing junior tasks with AI |
 | ✅ | Look for a Canada / Toronto angle |
-| ⬜ | Write key findings for the script |
+| ✅ | Write key findings for the script |
 | ⬜ | Add all sources to SOURCES.md |
 
 <br>
