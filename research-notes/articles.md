@@ -6,7 +6,7 @@
 
 **Title:**  The bottom rung returns as AI reshapes entry-level jobs
 **Source:**  IBM Think
-**Date:**  March 3, 2026
+**Date:**  March 2, 2026
 **Link:**  https://www.ibm.com/think/news/entry-level-roles-get-reset-ai
 
 **Main point:**
@@ -34,16 +34,16 @@ Salesforce is actively hiring 1,000 new graduates and interns specifically to he
 
 ### 📰 Article 3
 
-**Title:**  
-**Source:**  
-**Date:**  
-**Link:**  
+**Title:**  Myth vs. fact: Is AI really killing entry-level jobs?
+**Source:**  HR Executive
+**Date:**  February 27, 2026
+**Link:**  https://hrexecutive.com/myth-vs-fact-is-ai-really-killing-entrylevel-jobs/
 
 **Main point:**
-> Write here...
+A survey by the Institute for Corporate Productivity (i4cp) found that early-career hiring has actually held steady over the past two years. For companies that did reduce hiring, economic uncertainty and cost pressures were the top reasons—not AI automation.
 
 **Useful number or quote:**
-> Write here...
+"Most (43%) of the survey respondents from larger companies reported that the volume of hiring of early career talent in their organizations has remained the same in the past two years."
 
 <br>
 
