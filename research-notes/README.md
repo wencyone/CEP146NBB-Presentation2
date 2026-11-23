@@ -14,7 +14,7 @@
 | ✅ | Find 3–5 news articles from the last 6–12 months |
 | ✅ | Find real numbers about entry-level hiring and AI |
 | ✅ | Find examples of companies replacing junior tasks with AI |
-| ⬜ | Look for a Canada / Toronto angle |
+| ✅ | Look for a Canada / Toronto angle |
 | ⬜ | Write key findings for the script |
 | ⬜ | Add all sources to SOURCES.md |
 
