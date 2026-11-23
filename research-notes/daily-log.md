@@ -8,7 +8,7 @@
 Checked the group poll and confirmed our topic is "AI and entry-level jobs." Started researching recent news articles (from the last 6-12 months) and found  five strong sources, such as, MIT Tech Review, BSI, and Economic Times HR. Extracted the main arguments and key statistics from each.
 
 **🎯 What will I do next?**
-> Write here...
+Synthesize the research into a 3-minute presentation script, organize the in-text citations, and prepare the reference list for the group.
 
 **🚧 Any problems?**
 > Write here...
