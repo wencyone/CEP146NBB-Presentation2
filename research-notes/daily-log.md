@@ -14,7 +14,7 @@ Synthesize the research into a 3-minute presentation script, organize the in-tex
 Found it a bit challenging to filter out general "AI will take over the world" articles and find data specifically focused on entry-level roles rather than overall job losses.
 
 **🤖 Did I use AI today? For what?**
-> Write here...
+brainstorm search keywords like "AI impact on junior tech hiring.
 
 <br>
 
