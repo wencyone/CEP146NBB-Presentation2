@@ -11,7 +11,7 @@ Checked the group poll and confirmed our topic is "AI and entry-level jobs." Sta
 Synthesize the research into a 3-minute presentation script, organize the in-text citations, and prepare the reference list for the group.
 
 **🚧 Any problems?**
-> Write here...
+Found it a bit challenging to filter out general "AI will take over the world" articles and find data specifically focused on entry-level roles rather than overall job losses.
 
 **🤖 Did I use AI today? For what?**
 > Write here...
