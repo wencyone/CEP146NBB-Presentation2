@@ -30,4 +30,4 @@ Share the script with my group members so we can divide the speaking parts, prac
 The 3-minute time limit is very strict. It's hard to fit all the great statistics without rushing the speech. We will need to practice to ensure we don't go over time.
 
 **🤖 Did I use AI today? For what?**
-> Write here...
+Yes. I used AI to rephrase some sentences
