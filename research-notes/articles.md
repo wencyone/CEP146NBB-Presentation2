@@ -49,16 +49,16 @@ A survey by the Institute for Corporate Productivity (i4cp) found that early-car
 
 ### 📰 Article 4
 
-**Title:**  
-**Source:**  
-**Date:**  
-**Link:**  
+**Title:**  Coding Jobs Vanish For Juniors As AI Reshapes Career Path
+**Source:**  Forbes
+**Date:**  August 9, 2026
+**Link:**  https://www.forbes.com/sites/josipamajic/2026/08/09/coding-jobs-vanish-for-juniors-as-ai-reshapes-career-path/
 
 **Main point:**
-> Write here...
+Employment for junior software developers has declined for 33 consecutive months. As AI tools become capable of writing and self-correcting code, entry-level coding tasks are being automated, shifting the market demand toward senior engineers who can oversee AI-generated output.
 
 **Useful number or quote:**
-> Write here...
+"junior software developer employment has declined for 33 consecutive months."
 
 <br>
 
