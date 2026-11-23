@@ -13,22 +13,22 @@
 Contrary to the doom narrative, IBM plans to triple its US entry-level hiring in 2026. The company is redefining entry-level roles to focus on analysis, problem solving, and responsible AI use, as 67% of global CEOs say AI is actually increasing entry-level headcount.
 
 **Useful number or quote:**
-IBM plans to triple US entry-level hiring in 2026" and "67% of global CEOs say AI is increasing entry-level headcount, not reducing it
+"IBM plans to triple US entry-level hiring in 2026" and "67% of global CEOs say AI is increasing entry-level headcount, not reducing it"
 
 <br>
 
 ### 📰 Article 2
 
-**Title:**  
-**Source:**  
-**Date:**  
-**Link:**  
+**Title:** Salesforce CEO Marc Benioff says AI won’t kill entry-level jobs. He’s hiring 1,000 new grads to prove it 
+**Source:**  Fortune
+**Date:**  April 27, 2026
+**Link:**  https://fortune.com/2026/04/27/salesforce-ceo-marc-benioff-hiring-1000-new-grads-ai-jobs/
 
 **Main point:**
-> Write here...
+Salesforce is actively hiring 1,000 new graduates and interns specifically to help build its AI platforms. This directly challenges the narrative that AI will wipe out early-career white-collar roles, showing that companies need young talent to develop AI systems.
 
 **Useful number or quote:**
-> Write here...
+"We’re hiring 1,000 new grads & interns right now to ride the AI exponential."
 
 <br>
 
