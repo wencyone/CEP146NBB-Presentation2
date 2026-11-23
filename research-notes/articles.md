@@ -64,15 +64,15 @@ Employment for junior software developers has declined for 33 consecutive months
 
 ### 📰 Article 5
 
-**Title:**  
-**Source:**  
-**Date:**  
-**Link:**  
+**Title:**  Entry-level work didn’t disappear, PwC finds with ‘seniorization.’ It just morphed into something young workers can’t get
+**Source:**  Fortune (PwC 2026 AI Jobs Barometer)
+**Date:**  June 18, 2026
+**Link:**  https://fortune.com/2026/06/18/entry-level-work-ai-pwc-seniorization-report/
 
 **Main point:**
-> Write here...
+AI is not eliminating entry-level jobs, but it is changing the requirements. PwC's analysis of 1 billion job postings found that entry-level roles in highly AI-exposed fields now demand senior-level skills (like strategic decision-making and leadership), a trend called "seniorization.
 
 **Useful number or quote:**
-> Write here...
+"entry-level roles in highly AI-exposed occupations are now 7x more likely to require skills that have historically appeared later in a worker’s career."
 
 <br>
