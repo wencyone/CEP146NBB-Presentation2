@@ -4,16 +4,16 @@
 
 ### 📰 Article 1
 
-**Title:**  
-**Source:**  
-**Date:**  
-**Link:**  
+**Title:**  The bottom rung returns as AI reshapes entry-level jobs
+**Source:**  IBM Think
+**Date:**  March 3, 2026
+**Link:**  https://www.ibm.com/think/news/entry-level-roles-get-reset-ai
 
 **Main point:**
-> Write here...
+Contrary to the doom narrative, IBM plans to triple its US entry-level hiring in 2026. The company is redefining entry-level roles to focus on analysis, problem solving, and responsible AI use, as 67% of global CEOs say AI is actually increasing entry-level headcount.
 
 **Useful number or quote:**
-> Write here...
+IBM plans to triple US entry-level hiring in 2026" and "67% of global CEOs say AI is increasing entry-level headcount, not reducing it
 
 <br>
 
