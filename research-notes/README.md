@@ -16,7 +16,7 @@
 | ✅ | Find examples of companies replacing junior tasks with AI |
 | ✅ | Look for a Canada / Toronto angle |
 | ✅ | Write key findings for the script |
-| ⬜ | Add all sources to SOURCES.md |
+| ✅ | Add all sources to SOURCES.md |
 
 <br>
 
