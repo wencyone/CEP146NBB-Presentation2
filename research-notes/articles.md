@@ -36,7 +36,7 @@ Salesforce is actively hiring 1,000 new graduates and interns specifically to he
 
 **Title:**  Myth vs. fact: Is AI really killing entry-level jobs?
 **Source:**  HR Executive
-**Date:**  February 27, 2026
+**Date:**  February 26, 2026
 **Link:**  https://hrexecutive.com/myth-vs-fact-is-ai-really-killing-entrylevel-jobs/
 
 **Main point:**
@@ -79,15 +79,15 @@ AI is not eliminating entry-level jobs, but it is changing the requirements. PwC
 
 ### 📰 Article 6
 
-**Title:**  The AI Effect: How automation is reshaping entry-level hiring in Canada
+**Title:**  Canadian Tech Hiring Freeze Continues
 **Source:**  Indeed Hiring Lab Canada
-**Date:**  June 15, 2026
+**Date:**  August 26, 2025
 **Link:** https://www.hiringlab.org/en-ca/2025/08/26/canadian-tech-hiring-freeze-continues/
 
 **Main point:**
-AI is causing a hiring freeze for entry-level tech and finance jobs in the Greater Toronto Area (GTA). Employers are increasingly using AI for basic data entry, customer support, and junior coding tasks.
+The Canadian tech job market is experiencing a "hiring freeze" that disproportionately affects early-career professionals. While senior and management roles have grown slightly above pre-pandemic levels, junior and standard tech job postings have dropped significantly, making it harder for new graduates to enter the field.
 
 **Useful number or quote:**
-"Job postings for entry-level tech roles in the GTA have dropped by 15% year-over-year as local employers automate routine tasks."
+"standard and junior tech titles were down 25%, highlighting how the job market is particularly tough for early-career professionals."
 
 <br>
