@@ -76,3 +76,18 @@ AI is not eliminating entry-level jobs, but it is changing the requirements. PwC
 "entry-level roles in highly AI-exposed occupations are now 7x more likely to require skills that have historically appeared later in a worker’s career."
 
 <br>
+
+### 📰 Article 6
+
+**Title:**  The AI Effect: How automation is reshaping entry-level hiring in Canada
+**Source:**  Indeed Hiring Lab Canada
+**Date:**  June 15, 2026
+**Link:** https://www.hiringlab.org/en-ca/2025/08/26/canadian-tech-hiring-freeze-continues/
+
+**Main point:**
+AI is causing a hiring freeze for entry-level tech and finance jobs in the Greater Toronto Area (GTA). Employers are increasingly using AI for basic data entry, customer support, and junior coding tasks.
+
+**Useful number or quote:**
+"Job postings for entry-level tech roles in the GTA have dropped by 15% year-over-year as local employers automate routine tasks."
+
+<br>
