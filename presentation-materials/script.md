@@ -6,7 +6,13 @@
 
 **Speaker:**  
 
-> Write here...
+> Good morning everyone.
+>
+> Today, I'm going to talk about how artificial intelligence, or AI, is changing the job market for new graduates, especially students like us who are preparing to start our careers.
+>
+> AI is becoming more advanced, and companies are using it to complete tasks that were previously done by employees.
+>
+> This raises an important question: Will AI make it harder for new graduates to find jobs?
 
 <br>
 
@@ -14,7 +20,13 @@
 
 **Speaker:**  
 
-> Write here...
+> According to a Forbes article published in August 2026, employment for junior software developers has declined for 33 consecutive months.
+>
+> One reason is that AI can now write code, identify mistakes, and even correct them. This means companies may not need as many junior developers for basic programming tasks.
+>
+> In Canada, Indeed Hiring Lab reported that junior and standard tech job postings were down by 25% compared to pre-pandemic levels.
+>
+> However, not all the news is negative. IBM announced plans to triple its entry-level hiring in 2026, while Salesforce announced that it was hiring 1,000 new graduates and interns to help develop its AI platforms.
 
 <br>
 
@@ -22,7 +34,15 @@
 
 **Speaker:**  
 
-> Write here...
+> This matters because many students spend years studying and preparing for jobs that may be changing before they even graduate.
+>
+> According to Fortune, research from PwC found that entry-level jobs in fields heavily affected by AI are now seven times more likely to require skills that were traditionally expected from experienced workers.
+>
+> This trend is called **seniorization**.
+>
+> Basically, companies are expecting new graduates to have more advanced skills, even when applying for their first job.
+>
+> However, research reported by HR Executive also shows that AI is not the only reason companies are hiring fewer people. Economic uncertainty and company costs are also important factors.
 
 <br>
 
@@ -30,7 +50,17 @@
 
 **Speaker:**  
 
-> Write here...
+> So, what can students like us do to prepare?
+>
+> First, we should learn how to use AI tools effectively instead of depending on them to do everything.
+>
+> Second, we should develop strong problem-solving and critical-thinking skills because AI can still make mistakes.
+>
+> Finally, gaining practical experience through co-op placements, internships, and personal projects can help us stand out when applying for jobs.
+>
+> To conclude, AI is creating both challenges and opportunities for new graduates. The important thing is that we continue learning and adapting to these changes.
+>
+> Thank you.
 
 <br>
 
