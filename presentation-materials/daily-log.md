@@ -18,16 +18,16 @@
 
 <br>
 
-### 📅 Day 2 – Date:
+### 📅 Day 2 – Date: December 7, 2026
 
 **✅ What did I do today?**
-> Write here...
+> I reviewed and edited all parts of my presentation script. I made changes to improve the wording, clarity, and flow of my ideas.
 
 **🎯 What will I do next?**
-> Write here...
+> I will check if my script is within the 3-minute time limit by practicing it and timing myself.
 
 **🚧 Any problems?**
-> Write here...
+> I feel like my script is still a little bit short, so I might need to add more information to reach the required time limit.
 
 **🤖 Did I use AI today? For what?**
-> Write here...
+> No, I did not use AI today. I edited and improved the script by myself.
