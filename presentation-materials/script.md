@@ -26,15 +26,11 @@
 
 **Speaker:**  
 
-> This matters because many students spend years studying and preparing for jobs that may be changing before they even graduate.
->
-> According to Fortune, research from PwC found that entry-level jobs in fields heavily affected by AI are now seven times more likely to require skills that were traditionally expected from experienced workers.
+> This matters because Software Development has become a popular course for students, and many students spend years studying and preparing for jobs that might not be in demand by the time they graduate. According to Fortune, research from PwC found that entry-level jobs in fields heavily affected by AI are now seven times more likely to require skills that were traditionally expected from experienced workers.
 >
 > This trend is called **seniorization**.
 >
-> Basically, companies are expecting new graduates to have more advanced skills, even when applying for their first job.
->
-> However, research reported by HR Executive also shows that AI is not the only reason companies are hiring fewer people. Economic uncertainty and company costs are also important factors.
+> Basically, companies are expecting new graduates to have more advanced skills, even when applying for their first job. However, research reported by HR Executive also shows that AI is not the only reason companies are hiring less people. Economic uncertainty and company costs are also important factors.
 
 <br>
 
@@ -45,9 +41,7 @@
 > So, what can students like us do to prepare?
 >
 > First, we should learn how to use AI tools effectively instead of depending on them to do everything.
->
 > Second, we should develop strong problem-solving and critical-thinking skills because AI can still make mistakes.
->
 > Finally, gaining practical experience through co-op placements, internships, and personal projects can help us stand out when applying for jobs.
 >
 > To conclude, AI is creating both challenges and opportunities for new graduates. The important thing is that we continue learning and adapting to these changes.
