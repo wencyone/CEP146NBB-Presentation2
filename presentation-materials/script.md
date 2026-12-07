@@ -8,11 +8,7 @@
 
 > Good morning everyone.
 >
-> Today, I'm going to talk about how artificial intelligence, or AI, is changing the job market for new graduates, especially students like us who are preparing to start our careers.
->
-> AI is becoming more advanced, and companies are using it to complete tasks that were previously done by employees.
->
-> This raises an important question: Will AI make it harder for new graduates to find jobs?
+> Today, we are going to talk about how artificial intelligence, is changing the job market for new graduates, especially students like us,planning to look for junior positions. AI is becoming more advanced, and companies are using it to complete tasks that were previously done by employees. This raises an important question: Will AI continue to make it harder for new graduates to find jobs?
 
 <br>
 
@@ -20,13 +16,9 @@
 
 **Speaker:**  
 
-> According to a Forbes article published in August 2026, employment for junior software developers has declined for 33 consecutive months.
+> According to a Forbes article published in August 2026, employment for junior software developers has declined for 33 months in a row. One of the reasons is that AI can now write code, identify mistakes, and even correct them. This means companies may not need as many junior developers for basic programming tasks.
 >
-> One reason is that AI can now write code, identify mistakes, and even correct them. This means companies may not need as many junior developers for basic programming tasks.
->
-> In Canada, Indeed Hiring Lab reported that junior and standard tech job postings were down by 25% compared to pre-pandemic levels.
->
-> However, not all the news is negative. IBM announced plans to triple its entry-level hiring in 2026, while Salesforce announced that it was hiring 1,000 new graduates and interns to help develop its AI platforms.
+> In Canada, Indeed Hiring Lab shows that junior and standard tech job postings reduced by 25% compared to pre-pandemic levels. However, not all the news is negative. IBM announced plans to triple its entry-level hiring in 2026, while Salesforce announced that it was hiring 1,000 new graduates and interns to help develop its AI platforms.
 
 <br>
 
