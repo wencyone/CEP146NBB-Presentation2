@@ -17,3 +17,19 @@
 > A little, to help with the markdown for the README design.
 
 <br>
+
+### 📅 Day 2 – Date: Dec 8, 2026
+
+**✅ What did I do today?**
+> Checked the repo against the project instructions. Found out the repo was private so the prof couldn't even open it, so I made it public. Also saw that the research and script were only on their branches and not on main yet.
+
+**🎯 What will I do next?**
+> Make Issues for the tasks and get the branches merged with pull requests.
+
+**🚧 Any problems?**
+> The private repo thing. If we didn't catch it the link wouldn't work when we submit.
+
+**🤖 Did I use AI today? For what?**
+> Yes, I used Claude to go through the repo and compare it with the checklist in the instructions.
+
+<br>
