@@ -26,6 +26,11 @@
 
 <br>
 
+🔗 Sources
+All references are in [SOURCES.md](SOURCES.md).
+
+<br>
+
 ![Video](https://img.shields.io/badge/🎥%20Presentation%20Video-4f46e5?style=for-the-badge)
 
 [![Watch on YouTube](https://img.shields.io/badge/Watch%20on%20YouTube-Coming%20Soon-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](#)
