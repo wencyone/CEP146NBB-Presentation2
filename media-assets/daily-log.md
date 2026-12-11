@@ -49,3 +49,17 @@
 > No! 
 
 <br>
+
+### 📅 Day 4 – Date: Dec 11, 2026
+
+**✅ What did I do today?**
+> Updated script.md to the final version with who says what and the timing. Diyako now asks the discussion question at the end so all 3 of us talk. Added key findings, the discussion question and a project files table to the README. Started the posts on the Discussion board.
+
+**🎯 What will I do next?**
+> Record our voice parts, put them on the video, upload it to YouTube as public, then do the AI evaluation and reflection.
+
+**🚧 Any problems?**
+> Our first script sounded kind of like AI wrote it, so we made it simpler and more like how we actually talk.
+
+**🤖 Did I use AI today? For what?**
+> Yes, Claude checked the script for parts that sounded like AI and fixed some grammar. It also helped me make the README sections and the Discussion posts.
