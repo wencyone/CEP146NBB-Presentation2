@@ -11,11 +11,11 @@
 
 | Status | Task |
 |:------:|------|
-| ⬜ | Make the slides / visuals |
-| ⬜ | Record all 3 members (real voices, no AI voices) |
-| ⬜ | Edit the video |
-| ⬜ | Check length is 2:30–3:00 |
-| ⬜ | Show the discussion question at the end |
+| x | Make the slides / visuals |
+| x | Record all 3 members (real voices, no AI voices) |
+| x | Edit the video |
+| x | Check length is 2:30–3:00 |
+| x | Show the discussion question at the end |
 | ⬜ | Upload to YouTube and set it to Public |
 | ⬜ | Add the YouTube link to the main README |
 
