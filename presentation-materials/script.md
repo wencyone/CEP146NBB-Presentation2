@@ -52,6 +52,6 @@
 
 ### ❓ Part 5 – Discussion question (2:35 – 3:00)
 
-**Speaker:**  Izzy & Vural
+**Speaker:**  Diyako
 
 > Write here...
