@@ -20,19 +20,52 @@
 
 ![Topic Summary](https://img.shields.io/badge/📖%20Topic%20Summary-4f46e5?style=for-the-badge)
 
+</div>
+
 *Entry-level jobs are usually where people get their first real work experience. Now a lot of companies use AI tools for the simple tasks that junior workers used to do, like writing basic code, answering customer emails, or doing data entry.*
 
 *In this project we look at how this is changing the job market for new graduates, what companies and researchers are saying about it, and what students like us can do to stay ready for work.*
 
 <br>
 
-🔗 Sources
-All references are in [SOURCES.md](SOURCES.md).
+<div align="center">
+
+![Key Findings](https://img.shields.io/badge/🔍%20Key%20Findings-4f46e5?style=for-the-badge)
+
+</div>
+
+- **Junior dev jobs keep dropping.** Forbes (Aug 2026) says jobs for junior software developers went down for 33 months in a row, partly because AI can now write, check and fix basic code.
+- **Canada is seeing it too.** Indeed Hiring Lab says junior and regular tech job postings are down 25% compared to before the pandemic.
+- **"Seniorization."** PwC research (via Fortune) found entry-level jobs in fields hit hard by AI are 7x more likely to ask for skills that used to be expected from experienced workers.
+- **AI isn't the only reason.** HR Executive reports that the economy and company costs also explain why companies hire fewer people.
+- **Some companies are going the other way.** IBM plans to triple entry-level hiring in 2026, and Salesforce is hiring 1,000 new grads and interns to work on AI.
 
 <br>
+
+<div align="center">
 
 ![Video](https://img.shields.io/badge/🎥%20Presentation%20Video-4f46e5?style=for-the-badge)
 
 [![Watch on YouTube](https://img.shields.io/badge/Watch%20on%20YouTube-Coming%20Soon-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](#)
+
+<br>
+
+![Discussion Question](https://img.shields.io/badge/❓%20Discussion%20Question-f59e0b?style=for-the-badge)
+
+### *If AI can do most junior tasks, should companies still be responsible for training new grads?*
+
+Reply in [Discussions](https://github.com/wencyone/CEP146NBB-Presentation2/discussions) 💬
+
+<br>
+
+![Project Files](https://img.shields.io/badge/📂%20Project%20Files-4f46e5?style=for-the-badge)
+
+| File | What's inside |
+|------|---------------|
+| [📝 Script](presentation-materials/script.md) | Final video script with speakers and timing |
+| [📚 Research notes](research-notes/) | Articles and notes from our research |
+| [🔗 Sources](SOURCES.md) | All references we used |
+| [🤖 AI evaluation](ai-evaluation/) | Our prompts and the answers from 2 AI models |
+| [💭 Reflection](reflection.md) | What we learned about AI grading and AI research |
 
 </div>
