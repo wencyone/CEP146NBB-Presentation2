@@ -4,7 +4,7 @@
 
 ### 🎬 Part 1 – Intro (0:00 – 0:30)
 
-**Speaker:**  
+**Speaker:**  Vural Demir
 
 > Good morning everyone.
 >
@@ -14,7 +14,7 @@
 
 ### 📊 Part 2 – What is happening (0:30 – 1:15)
 
-**Speaker:**  
+**Speaker:**  Vural Demir
 
 > According to a Forbes article published in August 2026, employment for junior software developers has declined for 33 months in a row. One of the reasons is that AI can now write code, identify mistakes, and even correct them. This means companies may not need as many junior developers for basic programming tasks.
 >
@@ -24,7 +24,7 @@
 
 ### 🌍 Part 3 – Why it matters (1:15 – 2:00)
 
-**Speaker:**  
+**Speaker:** Izzy 
 
 > This matters because Software Development has become a popular course for students, and many students spend years studying and preparing for jobs that might not be in demand by the time they graduate. According to Fortune, research from PwC found that entry-level jobs in fields heavily affected by AI are now seven times more likely to require skills that were traditionally expected from experienced workers.
 >
@@ -36,7 +36,7 @@
 
 ### 🎓 Part 4 – What students can do (2:00 – 2:35)
 
-**Speaker:**  
+**Speaker:**  Izzy 
 
 > So, what can students like us do to prepare?
 >
@@ -52,6 +52,6 @@
 
 ### ❓ Part 5 – Discussion question (2:35 – 3:00)
 
-**Speaker:**  
+**Speaker:**  Izzy & Vural
 
 > Write here...
