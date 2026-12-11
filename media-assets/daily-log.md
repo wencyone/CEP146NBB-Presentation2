@@ -33,3 +33,19 @@
 > Yes, I used Claude to go through the repo and compare it with the checklist in the instructions.
 
 <br>
+
+### 📅 Day 3 – Date: Dec 10, 2026
+
+**✅ What did I do today?**
+> Opened Issues for every task and assigned them. Reviewed Israel's script PR and Diyako's SOURCES.md PR, left comments and merged both. Then we talked about how the video should look and I started on an animated version with cartoon versions of us.
+
+**🎯 What will I do next?**
+> Finish the video visuals, update the script to the final version and fix the README.
+
+**🚧 Any problems?**
+> SOURCES.md looked like it was missing on main at first, but it was just GitHub showing an old version. Also the first video design looked too much like slides so I changed it.
+
+**🤖 Did I use AI today? For what?**
+> No! 
+
+<br>
