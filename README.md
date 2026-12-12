@@ -46,7 +46,9 @@
 
 ![Video](https://img.shields.io/badge/🎥%20Presentation%20Video-4f46e5?style=for-the-badge)
 
-[![Watch on YouTube](https://img.shields.io/badge/Watch%20on%20YouTube-Coming%20Soon-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](#)
+[![Watch on YouTube](https://img.shields.io/badge/Watch%20on%20YouTube-Click%20Here-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/-vx7agt2jcQ)
+
+[![Video thumbnail](https://img.youtube.com/vi/-vx7agt2jcQ/maxresdefault.jpg)](https://youtu.be/-vx7agt2jcQ)
 
 <br>
 
