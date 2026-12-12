@@ -4,7 +4,7 @@
 
 ![Course](https://img.shields.io/badge/Course-Essential%20Tools%20for%20Programmer-4f46e5?style=for-the-badge)
 ![Topic](https://img.shields.io/badge/Topic-AI%20%26%20Jobs-06b6d4?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-In%20Progress-f59e0b?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Completed-22c55e?style=for-the-badge)
 
 <br>
 
