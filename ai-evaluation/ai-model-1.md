@@ -2,9 +2,9 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,100:06b6d4&height=150&section=header&text=AI%20Model%201&fontSize=36&fontColor=ffffff&fontAlignY=40" width="100%">
 </div>
 
-**AI model:** ChatGPT (OpenAI)  
-**Version:** Free plan (default model)
-**Date:** Dec 11, 2026  
+**AI model:** ChatGPT (OpenAI)<br>
+**Version:** Free plan (default model)<br>
+**Date:** Dec 11, 2026
 
 ### 💬 Our Prompt
 
